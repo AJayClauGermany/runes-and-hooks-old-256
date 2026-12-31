@@ -1,0 +1,14 @@
+---
+summary: Local state, one derived value, an event handler and a Skeleton component.
+---
+
+import { Day00 } from '@repo/react/day-00';
+import reactSource from '@repo/react/day-00?raw';
+import SvelteDay00 from '@repo/svelte/day-00';
+import svelteSource from '@repo/svelte/day-00?raw';
+import Comparison from '../../components/Comparison.astro';
+
+<Comparison {...{ reactSource, svelteSource }}>
+  <Day00 slot="react" client:load />
+  <SvelteDay00 slot="svelte" client:load />
+</Comparison>

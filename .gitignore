@@ -1,0 +1,21 @@
+node_modules
+.turbo
+.DS_Store
+*.log
+*.tsbuildinfo
+
+# build output
+dist
+dist-farm
+.next
+next-env.d.ts
+.svelte-kit
+.astro
+.nuxt
+.output
+.vercel
+
+# secrets
+.env
+.env.*
+!.env.example

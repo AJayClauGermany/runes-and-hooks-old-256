@@ -1,0 +1,27 @@
+{
+  "name": "@repo/compare",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev --port 3001",
+    "build": "nuxt build",
+    "preview": "nuxt preview --port 3001",
+    "check-types": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@repo/elements-react": "workspace:*",
+    "@repo/elements-svelte": "workspace:*",
+    "@repo/exercises": "workspace:*",
+    "nuxt": "catalog:",
+    "vue": "catalog:"
+  },
+  "devDependencies": {
+    "@nuxt/rspack-builder": "catalog:",
+    "@nuxtjs/tailwindcss": "catalog:",
+    "@repo/tailwind-config": "workspace:*",
+    "tailwindcss": "catalog:",
+    "typescript": "catalog:",
+    "vue-tsc": "catalog:"
+  }
+}

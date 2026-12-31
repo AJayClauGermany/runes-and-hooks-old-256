@@ -1,0 +1,85 @@
+packages:
+  - apps/*
+  - packages/*
+
+# Every version is the minor that was current at the end of 2024, at its last patch.
+# Moving the project to a newer stack starts here.
+catalog:
+  # React
+  react: 19.0.9
+  react-dom: 19.0.9
+  '@types/react': 19.0.14
+  '@types/react-dom': 19.0.6
+  babel-plugin-react-compiler: 19.0.0-beta-55955c9-20241229
+  eslint-plugin-react-compiler: 19.0.0-beta-55955c9-20241229
+  next: 15.1.12
+  eslint-config-next: 15.1.12
+  '@r2wc/react-to-web-component': 2.0.4
+
+  # Svelte
+  svelte: 5.16.6
+  svelte-check: 4.1.7
+  '@sveltejs/kit': 2.15.3
+  '@sveltejs/adapter-auto': 3.3.1
+  '@sveltejs/vite-plugin-svelte': 5.0.3
+
+  # Astro
+  astro: 5.1.10
+  '@astrojs/check': 0.9.4
+  '@astrojs/mdx': 4.0.8
+  '@astrojs/react': 4.1.6
+  '@astrojs/svelte': 7.0.13
+  '@astrojs/tailwind': 5.1.5
+
+  # Nuxt
+  nuxt: 3.15.4
+  '@nuxt/rspack-builder': 3.15.4
+  '@nuxtjs/tailwindcss': 6.12.2
+  '@rspack/core': 1.2.2
+  vue: 3.5.13
+  vue-tsc: 2.1.10
+  # Nuxt asks for these with a caret, which now reaches Nuxt 4's versions.
+  '@nuxt/cli': 3.21.1
+  nitropack: 2.10.4
+  '@rollup/plugin-replace': 6.0.2
+
+  # Styling. Skeleton v3 was in pre-release: these three came out together on 2024-12-18.
+  '@skeletonlabs/skeleton': 3.0.0-next.10
+  '@skeletonlabs/skeleton-react': 1.0.0-next.12
+  '@skeletonlabs/skeleton-svelte': 1.0.0-next.16
+  tailwindcss: 3.4.19
+  postcss: 8.4.49
+  autoprefixer: 10.4.20
+
+  # Bundlers
+  vite: 6.0.15
+  '@vitejs/plugin-react': 4.3.4
+  rolldown: 1.0.0-beta.1
+  rollup-plugin-svelte: 7.2.2
+  '@farmfe/core': 1.6.7
+  '@farmfe/cli': 1.0.5
+  '@farmfe/plugin-react': 1.2.6
+
+  # Tooling
+  turbo: 2.3.7
+  typescript: 5.7.3
+  '@types/node': 22.10.10
+  '@babel/core': 7.26.10
+  vitest: 2.1.9
+  jsdom: 25.0.1
+  '@testing-library/react': 16.1.0
+  '@testing-library/svelte': 5.2.6
+  '@testing-library/user-event': 14.5.2
+  '@testing-library/dom': 10.4.0
+  eslint: 9.17.0
+  '@eslint/js': 9.17.0
+  '@eslint/eslintrc': 3.2.0
+  typescript-eslint: 8.19.1
+  eslint-config-prettier: 9.1.2
+  eslint-plugin-react-hooks: 5.1.0
+  eslint-plugin-svelte: 2.46.1
+  globals: 15.14.0
+  prettier: 3.4.2
+  prettier-plugin-astro: 0.14.1
+  prettier-plugin-svelte: 3.3.3
+  prettier-plugin-tailwindcss: 0.6.9

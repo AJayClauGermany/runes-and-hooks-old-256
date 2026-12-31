@@ -1,0 +1,34 @@
+{
+  "name": "@repo/elements-react",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js",
+    "./farm": "./dist-farm/index.js"
+  },
+  "scripts": {
+    "build": "rolldown -c rolldown.config.js",
+    "build:farm": "farm build",
+    "check-types": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@babel/core": "catalog:",
+    "@farmfe/cli": "catalog:",
+    "@farmfe/core": "catalog:",
+    "@farmfe/plugin-react": "catalog:",
+    "@r2wc/react-to-web-component": "catalog:",
+    "@repo/eslint-config": "workspace:*",
+    "@repo/react": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "babel-plugin-react-compiler": "catalog:",
+    "eslint": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "rolldown": "catalog:",
+    "typescript": "catalog:"
+  }
+}
