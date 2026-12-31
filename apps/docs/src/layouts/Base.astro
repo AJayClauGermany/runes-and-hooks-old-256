@@ -1,0 +1,26 @@
+---
+import '@repo/tailwind-config/styles.css';
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>{title}</title>
+  </head>
+  <body data-theme="cerberus">
+    <main class="mx-auto max-w-7xl space-y-6 p-8">
+      <a href="/" class="anchor">Runes and hooks</a>
+      <h1 class="h1">{title}</h1>
+      <slot />
+    </main>
+  </body>
+</html>

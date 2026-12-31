@@ -1,0 +1,21 @@
+---
+import { Code } from 'astro:components';
+
+interface Props {
+  reactSource: string;
+  svelteSource: string;
+}
+
+const { reactSource, svelteSource } = Astro.props;
+---
+
+<div class="grid gap-6 lg:grid-cols-2">
+  <div class="min-w-0 space-y-4">
+    <slot name="react" />
+    <Code code={reactSource} lang="tsx" />
+  </div>
+  <div class="min-w-0 space-y-4">
+    <slot name="svelte" />
+    <Code code={svelteSource} lang="svelte" />
+  </div>
+</div>

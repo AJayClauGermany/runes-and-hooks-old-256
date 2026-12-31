@@ -1,0 +1,29 @@
+{
+  "name": "@repo/elements-svelte",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js",
+    "./farm": "./dist-farm/index.js"
+  },
+  "scripts": {
+    "build": "rolldown -c rolldown.config.js",
+    "build:farm": "farm build",
+    "check-types": "svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@farmfe/cli": "catalog:",
+    "@farmfe/core": "catalog:",
+    "@repo/eslint-config": "workspace:*",
+    "@repo/svelte": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "eslint": "catalog:",
+    "rolldown": "catalog:",
+    "rollup-plugin-svelte": "catalog:",
+    "svelte": "catalog:",
+    "svelte-check": "catalog:",
+    "typescript": "catalog:"
+  }
+}

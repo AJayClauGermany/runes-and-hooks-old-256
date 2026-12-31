@@ -1,0 +1,23 @@
+---
+import { readyExercises } from '@repo/exercises';
+import { getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  return Promise.all(
+    readyExercises.map(async (exercise) => {
+      const entry = await getEntry('days', exercise.slug);
+      if (!entry) throw new Error(`src/content/days/${exercise.slug}.mdx is missing`);
+      return { params: { slug: exercise.slug }, props: { exercise, entry } };
+    }),
+  );
+}
+
+const { exercise, entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<Base title={exercise.title}>
+  <p>{entry.data.summary}</p>
+  <Content />
+</Base>

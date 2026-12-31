@@ -1,0 +1,27 @@
+---
+import { exercises, source } from '@repo/exercises';
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Runes and hooks">
+  <p>
+    The <a href={source} class="anchor">Advent of Svelte 2023</a> challenges, written in Svelte 5 and
+    in React 19, to see how close the two are.
+  </p>
+  <ol class="space-y-2">
+    {
+      exercises.map(({ slug, day, title, ready }) => (
+        <li class:list={{ 'opacity-50': !ready }}>
+          {day}.{' '}
+          {ready ? (
+            <a href={`/day/${slug}`} class="anchor">
+              {title}
+            </a>
+          ) : (
+            title
+          )}
+        </li>
+      ))
+    }
+  </ol>
+</Base>

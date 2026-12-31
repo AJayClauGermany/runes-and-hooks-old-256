@@ -1,0 +1,11 @@
+pnpm-lock.yaml
+dist
+dist-farm
+.next
+next-env.d.ts
+.svelte-kit
+.astro
+.nuxt
+.output
+.vercel
+.turbo
